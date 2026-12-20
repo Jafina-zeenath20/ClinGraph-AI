@@ -1,0 +1,6 @@
+{
+  "name": "ClinGraph AI",
+  "description": "Healthcare Graph RAG system combining Neo4j knowledge graphs, local vector embeddings, and LangChain with Groq LLM orchestration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

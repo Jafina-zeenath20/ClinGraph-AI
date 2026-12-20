@@ -1,0 +1,4 @@
+Patient ID,Patient Name,Age,Gender,Recorded Conditions,Medications,Allergies,Observations
+PT-1001,Sarah Jenkins,58,Female,Type 2 Diabetes Mellitus;Essential Hypertension,Metformin 500mg BID;Lisinopril 10mg QD,Penicillin G (Severe Anaphylaxis),HbA1c 7.8% (HIGH);Serum Creatinine 1.1 mg/dL
+PT-1002,Robert Chen,64,Male,Atrial Fibrillation;Coronary Artery Disease,Apixaban 5mg BID;Atorvastatin 40mg QD,Sulfa drugs (Moderate Rash),NT-proBNP 420 pg/mL (HIGH)
+PT-1003,Elena Rostova,42,Female,Moderate Persistent Asthma,Fluticasone/Salmeterol 250/50 mcg BID;Albuterol HFA PRN,Aspirin NSAIDs (Severe Bronchospasm),FEV1/FVC 68% (LOW)

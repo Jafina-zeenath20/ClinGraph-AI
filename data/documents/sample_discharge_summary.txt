@@ -1,0 +1,26 @@
+HOSPITAL CLINICAL DISCHARGE SUMMARY
+PATIENT NAME: Sarah Jenkins
+PATIENT ID: PT-1001
+DOB: 1968-05-14 (Age: 58) | GENDER: Female
+ADMISSION DATE: 2024-10-15 | DISCHARGE DATE: 2024-10-18
+ATTENDING PHYSICIAN: Dr. Aris Thorne, MD, Endocrinology & Internal Medicine
+
+DISCHARGE DIAGNOSES:
+1. Suboptimally controlled Type 2 Diabetes Mellitus with mild hyperglycemia (ICD-10: E11.65).
+2. Essential Hypertension, well-compensated on current therapy (ICD-10: I10).
+3. Incipient diabetic nephropathy screening; baseline serum creatinine 1.1 mg/dL, eGFR 58 mL/min/1.73m2.
+
+ALLERGY ALERT:
+Severe allergy to Penicillin G documented. Patient experienced immediate urticaria and angioedema during 2012 dental procedure. Avoid all beta-lactams and cephalosporins without prior desensitization protocol.
+
+HOSPITAL COURSE & PHARMACOTHERAPY:
+Patient presented following routine lab screening exhibiting elevated HbA1c of 7.8% and postprandial glucose peaks reaching 195 mg/dL. Renal function evaluated with serum creatinine 1.1 mg/dL. 
+Metformin was continued at 500 mg PO BID with meals. Given borderline eGFR, patient was counseled on adequate hydration and nephrology review. Lisinopril 10 mg daily maintained with excellent blood pressure control (124/78 mmHg).
+
+DISCHARGE MEDICATIONS:
+- Metformin 500 mg PO BID with morning and evening meals.
+- Lisinopril 10 mg PO once daily in morning.
+- Atorvastatin 20 mg PO once daily at bedtime (initiated for cardiovascular risk reduction).
+
+FOLLOW-UP PLAN:
+Repeat comprehensive metabolic panel and HbA1c in 12 weeks. Maintain low-sodium, diabetic medical nutrition therapy.

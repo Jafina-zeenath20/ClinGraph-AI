@@ -1,0 +1,217 @@
+[
+  {
+    "patient": {
+      "patient_id": "PT-1001",
+      "name": "Sarah Jenkins",
+      "age": 58,
+      "gender": "Female",
+      "record_status": "ACTIVE",
+      "source_record_id": "SYNTH-EHR-001"
+    },
+    "conditions": [
+      {
+        "condition_id": "COND-1001-T2D",
+        "name": "Type 2 Diabetes Mellitus",
+        "icd10_code": "E11.9",
+        "clinical_status": "ACTIVE",
+        "verification_status": "CONFIRMED",
+        "onset_date": "2021-04-12"
+      },
+      {
+        "condition_id": "COND-1001-HTN",
+        "name": "Essential Hypertension",
+        "icd10_code": "I10",
+        "clinical_status": "ACTIVE",
+        "verification_status": "CONFIRMED",
+        "onset_date": "2019-09-03"
+      }
+    ],
+    "medications": [
+      {
+        "medication_id": "MED-1001-MET",
+        "name": "Metformin",
+        "dosage": "500 mg",
+        "frequency": "Twice daily",
+        "route": "oral",
+        "medication_status": "ACTIVE",
+        "prescribed_date": "2021-04-15",
+        "prescriber": "Dr. Aris Thorne"
+      },
+      {
+        "medication_id": "MED-1001-LIS",
+        "name": "Lisinopril",
+        "dosage": "10 mg",
+        "frequency": "Once daily in the morning",
+        "route": "oral",
+        "medication_status": "ACTIVE",
+        "prescribed_date": "2019-09-10",
+        "prescriber": "Dr. Aris Thorne"
+      }
+    ],
+    "allergies": [
+      {
+        "allergy_id": "ALG-1001-PEN",
+        "allergen": "Penicillin G",
+        "category": "MEDICATION",
+        "severity": "SEVERE",
+        "reaction": "Anaphylaxis and generalized urticaria"
+      }
+    ],
+    "observations": [
+      {
+        "observation_id": "OBS-1001-HBA1C",
+        "code": "4548-4",
+        "analyte_name": "Hemoglobin A1c",
+        "value": 7.8,
+        "unit": "%",
+        "reference_range": "< 5.7 %",
+        "interpretation": "HIGH",
+        "observation_date": "2024-10-18"
+      },
+      {
+        "observation_id": "OBS-1001-CREAT",
+        "code": "2160-0",
+        "analyte_name": "Serum Creatinine",
+        "value": 1.1,
+        "unit": "mg/dL",
+        "reference_range": "0.59 - 1.04 mg/dL",
+        "interpretation": "SLIGHTLY_ELEVATED",
+        "observation_date": "2024-10-18"
+      }
+    ]
+  },
+  {
+    "patient": {
+      "patient_id": "PT-1002",
+      "name": "Robert Chen",
+      "age": 64,
+      "gender": "Male",
+      "record_status": "ACTIVE",
+      "source_record_id": "SYNTH-EHR-002"
+    },
+    "conditions": [
+      {
+        "condition_id": "COND-1002-AFIB",
+        "name": "Atrial Fibrillation",
+        "icd10_code": "I48.91",
+        "clinical_status": "ACTIVE",
+        "verification_status": "CONFIRMED",
+        "onset_date": "2022-01-20"
+      },
+      {
+        "condition_id": "COND-1002-CAD",
+        "name": "Coronary Artery Disease",
+        "icd10_code": "I25.10",
+        "clinical_status": "ACTIVE",
+        "verification_status": "CONFIRMED",
+        "onset_date": "2020-08-11"
+      }
+    ],
+    "medications": [
+      {
+        "medication_id": "MED-1002-API",
+        "name": "Apixaban (Eliquis)",
+        "dosage": "5 mg",
+        "frequency": "Twice daily",
+        "route": "oral",
+        "medication_status": "ACTIVE",
+        "prescribed_date": "2022-01-25",
+        "prescriber": "Dr. Maya Patel"
+      },
+      {
+        "medication_id": "MED-1002-ATO",
+        "name": "Atorvastatin",
+        "dosage": "40 mg",
+        "frequency": "Once daily at bedtime",
+        "route": "oral",
+        "medication_status": "ACTIVE",
+        "prescribed_date": "2020-08-15",
+        "prescriber": "Dr. Maya Patel"
+      }
+    ],
+    "allergies": [
+      {
+        "allergy_id": "ALG-1002-SUL",
+        "allergen": "Sulfa drugs (Sulfamethoxazole)",
+        "category": "MEDICATION",
+        "severity": "MODERATE",
+        "reaction": "Maculopapular cutaneous rash"
+      }
+    ],
+    "observations": [
+      {
+        "observation_id": "OBS-1002-BNP",
+        "code": "33762-6",
+        "analyte_name": "NT-proBNP",
+        "value": 420.0,
+        "unit": "pg/mL",
+        "reference_range": "< 125 pg/mL",
+        "interpretation": "HIGH",
+        "observation_date": "2024-09-05"
+      }
+    ]
+  },
+  {
+    "patient": {
+      "patient_id": "PT-1003",
+      "name": "Elena Rostova",
+      "age": 42,
+      "gender": "Female",
+      "record_status": "ACTIVE",
+      "source_record_id": "SYNTH-EHR-003"
+    },
+    "conditions": [
+      {
+        "condition_id": "COND-1003-ASTH",
+        "name": "Moderate Persistent Asthma",
+        "icd10_code": "J45.40",
+        "clinical_status": "ACTIVE",
+        "verification_status": "CONFIRMED",
+        "onset_date": "2015-11-04"
+      }
+    ],
+    "medications": [
+      {
+        "medication_id": "MED-1003-ADV",
+        "name": "Fluticasone/Salmeterol",
+        "dosage": "250/50 mcg",
+        "frequency": "1 inhalation twice daily",
+        "route": "inhalation",
+        "medication_status": "ACTIVE",
+        "prescribed_date": "2023-03-01",
+        "prescriber": "Dr. Lucas Vance"
+      },
+      {
+        "medication_id": "MED-1003-ALB",
+        "name": "Albuterol HFA",
+        "dosage": "90 mcg",
+        "frequency": "1-2 puffs every 4-6 hours PRN wheezing",
+        "route": "inhalation",
+        "medication_status": "ACTIVE",
+        "prescribed_date": "2015-11-04",
+        "prescriber": "Dr. Lucas Vance"
+      }
+    ],
+    "allergies": [
+      {
+        "allergy_id": "ALG-1003-ASA",
+        "allergen": "Aspirin & NSAIDs",
+        "category": "MEDICATION",
+        "severity": "SEVERE",
+        "reaction": "Severe bronchospasm (Samter triad variant)"
+      }
+    ],
+    "observations": [
+      {
+        "observation_id": "OBS-1003-SPIRO",
+        "code": "19926-5",
+        "analyte_name": "FEV1 / FVC Ratio",
+        "value": 68.0,
+        "unit": "%",
+        "reference_range": ">= 75 %",
+        "interpretation": "LOW",
+        "observation_date": "2024-08-12"
+      }
+    ]
+  }
+]
